@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Radar de Seguridad Ciudadana — Medellín (2019–2023)
 
-## Getting Started
+MVP web interactivo de analítica cívica que permite a ciudadanos, líderes comunitarios y estudiantes explorar los patrones históricos de hurto a personas por comuna y franja horaria en Medellín, transformando datos abiertos en recomendaciones preventivas.
 
-First, run the development server:
+- **Aplicación en vivo:** [https://radar-seguridad-medellin.vercel.app](https://radar-seguridad-medellin.vercel.app)
+- **Repositorio:** [https://github.com/JaimeSN19/radar-seguridad-medellin](https://github.com/JaimeSN19/radar-seguridad-medellin)
+- **Asignatura:** Cátedra Industria TI — Universidad Nacional de Colombia, Sede Medellín
+- **Equipo:** Jaime Andres Saldarriaga Naranjo
 
+## Hallazgos Clave del Análisis
+A partir del procesamiento de **170,370 registros válidos** (periodo 2019–2023):
+1. **Concentración territorial:** El **52.5%** de los hurtos se concentra en solo tres comunas: **La Candelaria (Centro)**, **Laureles-Estadio** y **El Poblado**.
+2. **Inversión horaria en fin de semana:** Mientras en días hábiles los hurtos se distribuyen principalmente en la mañana y noche, los sábados y domingos la **madrugada (00:00–05:59)** se convierte en la franja más crítica del día.
+
+## Funcionalidades del MVP
+1. **Indicadores y Contraste Horario:** Tarjetas KPI con métricas reales y gráfico comparativo entre día hábil y fin de semana.
+2. **Explorador Territorial por Comuna:** Filtro dinámico para las 16 comunas y 5 corregimientos con desglose de modalidades y Top 5 de bienes más afectados.
+3. **Consultor Preventivo "Vigía Medellín":** Diagnóstico determinista por cruce de comuna y franja horaria con recomendaciones de autocuidado.
+
+## Fuente de Datos, Licencia y Privacidad
+- **Fuente:** Portal de Datos Abiertos de Medellín ([MEData](http://medata.gov.co)) / Sistema de Información para la Seguridad y la Convivencia (SISC) — Dataset *Hurto a persona* (corte: 30 de noviembre de 2023).
+- **Licencia:** Creative Commons Atribución-CompartirIgual 4.0 Internacional (**CC BY-SA 4.0**).
+- **Ética y Privacidad (Ley 1581 de 2012):** Se eliminaron identificadores individuales, coordenadas exactas y atributos demográficos sensibles antes de publicar los datos agregados. Los cruces territoriales-horarios con **menos de 5 casos históricos (1 a 4)** fueron suprimidos para evitar la reidentificación.
+
+## Arquitectura Técnica
+- **Limpieza y perfilamiento:** Python / Pandas en Google Colab (`scripts/`), exportando agregaciones estáticas en `src/data/hurto_medellin_limpio.json`.
+- **Frontend y API:** Next.js (App Router), TypeScript, Tailwind CSS y Recharts, con Route Handler en `/api/hurtos` y cabeceras `Cache-Control`.
+
+## Ejecución Local
 ```bash
+git clone [https://github.com/JaimeSN19/radar-seguridad-medellin.git](https://github.com/JaimeSN19/radar-seguridad-medellin.git)
+cd radar-seguridad-medellin
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
