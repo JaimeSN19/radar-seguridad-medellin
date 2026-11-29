@@ -1,0 +1,1960 @@
+{
+  "metadata": {
+    "fuente": "Alcaldía de Medellín - SISC / Policía Nacional (MEData)",
+    "licencia": "CC BY-SA 4.0",
+    "rango_historico_archivo": "2003-01-01 a 2023-11-30",
+    "periodo_analizado_mvp": "2019-01-01 a 2023-11-30",
+    "fecha_corte_datos": "2023-11-30",
+    "total_registros_archivo": 326489,
+    "total_registros_limpios_mvp": 170370,
+    "nota_privacidad": "Solo datos agregados. Columnas personales (edad, sexo, estado_civil, ocupacion, lat/lon exactas) eliminadas y conteos de 1 a 4 suprimidos (Ley 1581 de 2012)."
+  },
+  "tendencia_anual": [
+    {
+      "anio": 2019,
+      "casos": 45501
+    },
+    {
+      "anio": 2020,
+      "casos": 27635
+    },
+    {
+      "anio": 2021,
+      "casos": 34644
+    },
+    {
+      "anio": 2022,
+      "casos": 39088
+    },
+    {
+      "anio": 2023,
+      "casos": 23502
+    }
+  ],
+  "por_comuna": [
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "casos": 47570
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "casos": 21311
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "casos": 20525
+    },
+    {
+      "comuna": "16 - Belén",
+      "casos": 13020
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "casos": 9904
+    },
+    {
+      "comuna": "05 - Castilla",
+      "casos": 9197
+    },
+    {
+      "comuna": "07 - Robledo",
+      "casos": 8082
+    },
+    {
+      "comuna": "15 - Guayabal",
+      "casos": 7262
+    },
+    {
+      "comuna": "12 - La América",
+      "casos": 6750
+    },
+    {
+      "comuna": "09 - Buenos Aires",
+      "casos": 6083
+    },
+    {
+      "comuna": "08 - Villa Hermosa",
+      "casos": 4547
+    },
+    {
+      "comuna": "03 - Manrique",
+      "casos": 2928
+    },
+    {
+      "comuna": "13 - San Javier",
+      "casos": 2872
+    },
+    {
+      "comuna": "06 - Doce de Octubre",
+      "casos": 2572
+    },
+    {
+      "comuna": "60 - San Cristóbal",
+      "casos": 1947
+    },
+    {
+      "comuna": "01 - Popular",
+      "casos": 1592
+    },
+    {
+      "comuna": "02 - Santa Cruz",
+      "casos": 1377
+    },
+    {
+      "comuna": "80 - San Antonio de Prado",
+      "casos": 1182
+    },
+    {
+      "comuna": "90 - Santa Elena",
+      "casos": 1168
+    },
+    {
+      "comuna": "70 - Altavista",
+      "casos": 436
+    },
+    {
+      "comuna": "50 - San Sebastián de Palmitas",
+      "casos": 45
+    }
+  ],
+  "por_modalidad": [
+    {
+      "modalidad": "ATRACO",
+      "casos": 85552
+    },
+    {
+      "modalidad": "DESCUIDO",
+      "casos": 32570
+    },
+    {
+      "modalidad": "COSQUILLEO",
+      "casos": 26127
+    },
+    {
+      "modalidad": "RAPONAZO",
+      "casos": 10690
+    },
+    {
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 3216
+    },
+    {
+      "modalidad": "ENGAÑO",
+      "casos": 2973
+    },
+    {
+      "modalidad": "ESCOPOLAMINA",
+      "casos": 2312
+    },
+    {
+      "modalidad": "ROMPIMIENTO DE VENTANA",
+      "casos": 1890
+    },
+    {
+      "modalidad": "ROMPIMIENTO CERRADURA",
+      "casos": 1701
+    },
+    {
+      "modalidad": "HALADO",
+      "casos": 1270
+    }
+  ],
+  "por_bien": [
+    {
+      "bien": "CELULAR",
+      "casos": 50587
+    },
+    {
+      "bien": "PESO",
+      "casos": 24270
+    },
+    {
+      "bien": "SIN DATO",
+      "casos": 24160
+    },
+    {
+      "bien": "CÉDULA",
+      "casos": 9317
+    },
+    {
+      "bien": "ACCESORIOS PRENDAS DE VESTIR",
+      "casos": 8415
+    },
+    {
+      "bien": "TARJETA BANCARIA",
+      "casos": 6640
+    },
+    {
+      "bien": "COMPUTADOR",
+      "casos": 4147
+    },
+    {
+      "bien": "ELEMENTOS COMPUTADOR",
+      "casos": 4073
+    },
+    {
+      "bien": "BILLETERA",
+      "casos": 3663
+    },
+    {
+      "bien": "SIN DATO DOCUMENTOS",
+      "casos": 3113
+    }
+  ],
+  "comuna_y_modalidad": [
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "modalidad": "ATRACO",
+      "casos": 21731
+    },
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "modalidad": "COSQUILLEO",
+      "casos": 11311
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "modalidad": "ATRACO",
+      "casos": 10660
+    },
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "modalidad": "DESCUIDO",
+      "casos": 7671
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "modalidad": "ATRACO",
+      "casos": 7428
+    },
+    {
+      "comuna": "16 - Belén",
+      "modalidad": "ATRACO",
+      "casos": 6962
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "modalidad": "ATRACO",
+      "casos": 5320
+    },
+    {
+      "comuna": "05 - Castilla",
+      "modalidad": "ATRACO",
+      "casos": 5232
+    },
+    {
+      "comuna": "07 - Robledo",
+      "modalidad": "ATRACO",
+      "casos": 5215
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "modalidad": "DESCUIDO",
+      "casos": 4709
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "modalidad": "COSQUILLEO",
+      "casos": 4692
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "modalidad": "DESCUIDO",
+      "casos": 3981
+    },
+    {
+      "comuna": "12 - La América",
+      "modalidad": "ATRACO",
+      "casos": 3819
+    },
+    {
+      "comuna": "15 - Guayabal",
+      "modalidad": "ATRACO",
+      "casos": 3752
+    },
+    {
+      "comuna": "09 - Buenos Aires",
+      "modalidad": "ATRACO",
+      "casos": 3744
+    },
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "modalidad": "RAPONAZO",
+      "casos": 3494
+    },
+    {
+      "comuna": "16 - Belén",
+      "modalidad": "DESCUIDO",
+      "casos": 2889
+    },
+    {
+      "comuna": "08 - Villa Hermosa",
+      "modalidad": "ATRACO",
+      "casos": 2801
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "modalidad": "COSQUILLEO",
+      "casos": 2706
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "modalidad": "DESCUIDO",
+      "casos": 1818
+    },
+    {
+      "comuna": "06 - Doce de Octubre",
+      "modalidad": "ATRACO",
+      "casos": 1605
+    },
+    {
+      "comuna": "15 - Guayabal",
+      "modalidad": "DESCUIDO",
+      "casos": 1579
+    },
+    {
+      "comuna": "05 - Castilla",
+      "modalidad": "DESCUIDO",
+      "casos": 1547
+    },
+    {
+      "comuna": "13 - San Javier",
+      "modalidad": "ATRACO",
+      "casos": 1526
+    },
+    {
+      "comuna": "03 - Manrique",
+      "modalidad": "ATRACO",
+      "casos": 1520
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "modalidad": "COSQUILLEO",
+      "casos": 1412
+    },
+    {
+      "comuna": "05 - Castilla",
+      "modalidad": "COSQUILLEO",
+      "casos": 1329
+    },
+    {
+      "comuna": "07 - Robledo",
+      "modalidad": "DESCUIDO",
+      "casos": 1322
+    },
+    {
+      "comuna": "12 - La América",
+      "modalidad": "DESCUIDO",
+      "casos": 1282
+    },
+    {
+      "comuna": "09 - Buenos Aires",
+      "modalidad": "DESCUIDO",
+      "casos": 1113
+    },
+    {
+      "comuna": "60 - San Cristóbal",
+      "modalidad": "ATRACO",
+      "casos": 1097
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "modalidad": "RAPONAZO",
+      "casos": 1033
+    },
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "modalidad": "ENGAÑO",
+      "casos": 1026
+    },
+    {
+      "comuna": "16 - Belén",
+      "modalidad": "COSQUILLEO",
+      "casos": 1013
+    },
+    {
+      "comuna": "15 - Guayabal",
+      "modalidad": "COSQUILLEO",
+      "casos": 936
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "modalidad": "RAPONAZO",
+      "casos": 910
+    },
+    {
+      "comuna": "08 - Villa Hermosa",
+      "modalidad": "DESCUIDO",
+      "casos": 867
+    },
+    {
+      "comuna": "01 - Popular",
+      "modalidad": "ATRACO",
+      "casos": 851
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "modalidad": "RAPONAZO",
+      "casos": 822
+    },
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "modalidad": "ESCOPOLAMINA",
+      "casos": 724
+    },
+    {
+      "comuna": "90 - Santa Elena",
+      "modalidad": "ATRACO",
+      "casos": 719
+    },
+    {
+      "comuna": "02 - Santa Cruz",
+      "modalidad": "ATRACO",
+      "casos": 704
+    },
+    {
+      "comuna": "03 - Manrique",
+      "modalidad": "DESCUIDO",
+      "casos": 697
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 662
+    },
+    {
+      "comuna": "13 - San Javier",
+      "modalidad": "DESCUIDO",
+      "casos": 660
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 645
+    },
+    {
+      "comuna": "05 - Castilla",
+      "modalidad": "RAPONAZO",
+      "casos": 631
+    },
+    {
+      "comuna": "16 - Belén",
+      "modalidad": "RAPONAZO",
+      "casos": 585
+    },
+    {
+      "comuna": "80 - San Antonio de Prado",
+      "modalidad": "ATRACO",
+      "casos": 571
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "modalidad": "ROMPIMIENTO DE VENTANA",
+      "casos": 563
+    },
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 531
+    },
+    {
+      "comuna": "07 - Robledo",
+      "modalidad": "RAPONAZO",
+      "casos": 510
+    },
+    {
+      "comuna": "06 - Doce de Octubre",
+      "modalidad": "DESCUIDO",
+      "casos": 507
+    },
+    {
+      "comuna": "01 - Popular",
+      "modalidad": "DESCUIDO",
+      "casos": 484
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "modalidad": "ESCOPOLAMINA",
+      "casos": 463
+    },
+    {
+      "comuna": "60 - San Cristóbal",
+      "modalidad": "DESCUIDO",
+      "casos": 462
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "modalidad": "ESCOPOLAMINA",
+      "casos": 459
+    },
+    {
+      "comuna": "07 - Robledo",
+      "modalidad": "COSQUILLEO",
+      "casos": 458
+    },
+    {
+      "comuna": "12 - La América",
+      "modalidad": "COSQUILLEO",
+      "casos": 452
+    },
+    {
+      "comuna": "09 - Buenos Aires",
+      "modalidad": "RAPONAZO",
+      "casos": 447
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "modalidad": "ROMPIMIENTO DE VENTANA",
+      "casos": 445
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "modalidad": "ENGAÑO",
+      "casos": 405
+    },
+    {
+      "comuna": "16 - Belén",
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 398
+    },
+    {
+      "comuna": "12 - La América",
+      "modalidad": "RAPONAZO",
+      "casos": 379
+    },
+    {
+      "comuna": "09 - Buenos Aires",
+      "modalidad": "COSQUILLEO",
+      "casos": 362
+    },
+    {
+      "comuna": "02 - Santa Cruz",
+      "modalidad": "DESCUIDO",
+      "casos": 357
+    },
+    {
+      "comuna": "15 - Guayabal",
+      "modalidad": "RAPONAZO",
+      "casos": 352
+    },
+    {
+      "comuna": "03 - Manrique",
+      "modalidad": "RAPONAZO",
+      "casos": 335
+    },
+    {
+      "comuna": "08 - Villa Hermosa",
+      "modalidad": "RAPONAZO",
+      "casos": 332
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "modalidad": "ROMPIMIENTO CERRADURA",
+      "casos": 328
+    },
+    {
+      "comuna": "08 - Villa Hermosa",
+      "modalidad": "COSQUILLEO",
+      "casos": 327
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "modalidad": "ENGAÑO",
+      "casos": 326
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "modalidad": "HALADO",
+      "casos": 313
+    },
+    {
+      "comuna": "80 - San Antonio de Prado",
+      "modalidad": "DESCUIDO",
+      "casos": 304
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "modalidad": "ROMPIMIENTO CERRADURA",
+      "casos": 293
+    },
+    {
+      "comuna": "13 - San Javier",
+      "modalidad": "COSQUILLEO",
+      "casos": 260
+    },
+    {
+      "comuna": "70 - Altavista",
+      "modalidad": "ATRACO",
+      "casos": 259
+    },
+    {
+      "comuna": "16 - Belén",
+      "modalidad": "ROMPIMIENTO DE VENTANA",
+      "casos": 247
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "modalidad": "HALADO",
+      "casos": 232
+    },
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "modalidad": "SIN DATO",
+      "casos": 228
+    },
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "modalidad": "ROMPIMIENTO CERRADURA",
+      "casos": 226
+    },
+    {
+      "comuna": "90 - Santa Elena",
+      "modalidad": "DESCUIDO",
+      "casos": 220
+    },
+    {
+      "comuna": "16 - Belén",
+      "modalidad": "ENGAÑO",
+      "casos": 210
+    },
+    {
+      "comuna": "06 - Doce de Octubre",
+      "modalidad": "RAPONAZO",
+      "casos": 208
+    },
+    {
+      "comuna": "16 - Belén",
+      "modalidad": "ROMPIMIENTO CERRADURA",
+      "casos": 199
+    },
+    {
+      "comuna": "13 - San Javier",
+      "modalidad": "RAPONAZO",
+      "casos": 192
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "modalidad": "SIN DATO",
+      "casos": 192
+    },
+    {
+      "comuna": "16 - Belén",
+      "modalidad": "HALADO",
+      "casos": 188
+    },
+    {
+      "comuna": "03 - Manrique",
+      "modalidad": "COSQUILLEO",
+      "casos": 179
+    },
+    {
+      "comuna": "12 - La América",
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 179
+    },
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "modalidad": "ROMPIMIENTO DE VENTANA",
+      "casos": 175
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "modalidad": "SIN DATO",
+      "casos": 174
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "modalidad": "ENGAÑO",
+      "casos": 167
+    },
+    {
+      "comuna": "15 - Guayabal",
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 166
+    },
+    {
+      "comuna": "60 - San Cristóbal",
+      "modalidad": "COSQUILLEO",
+      "casos": 158
+    },
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "modalidad": "HALADO",
+      "casos": 156
+    },
+    {
+      "comuna": "80 - San Antonio de Prado",
+      "modalidad": "COSQUILLEO",
+      "casos": 153
+    },
+    {
+      "comuna": "12 - La América",
+      "modalidad": "ROMPIMIENTO DE VENTANA",
+      "casos": 147
+    },
+    {
+      "comuna": "05 - Castilla",
+      "modalidad": "ENGAÑO",
+      "casos": 134
+    },
+    {
+      "comuna": "01 - Popular",
+      "modalidad": "RAPONAZO",
+      "casos": 128
+    },
+    {
+      "comuna": "16 - Belén",
+      "modalidad": "SIN DATO",
+      "casos": 127
+    },
+    {
+      "comuna": "12 - La América",
+      "modalidad": "ENGAÑO",
+      "casos": 124
+    },
+    {
+      "comuna": "02 - Santa Cruz",
+      "modalidad": "RAPONAZO",
+      "casos": 121
+    },
+    {
+      "comuna": "16 - Belén",
+      "modalidad": "ESCOPOLAMINA",
+      "casos": 119
+    },
+    {
+      "comuna": "07 - Robledo",
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 113
+    },
+    {
+      "comuna": "12 - La América",
+      "modalidad": "ROMPIMIENTO CERRADURA",
+      "casos": 112
+    },
+    {
+      "comuna": "60 - San Cristóbal",
+      "modalidad": "RAPONAZO",
+      "casos": 111
+    },
+    {
+      "comuna": "07 - Robledo",
+      "modalidad": "ENGAÑO",
+      "casos": 108
+    },
+    {
+      "comuna": "06 - Doce de Octubre",
+      "modalidad": "COSQUILLEO",
+      "casos": 105
+    },
+    {
+      "comuna": "70 - Altavista",
+      "modalidad": "DESCUIDO",
+      "casos": 96
+    },
+    {
+      "comuna": "02 - Santa Cruz",
+      "modalidad": "COSQUILLEO",
+      "casos": 95
+    },
+    {
+      "comuna": "15 - Guayabal",
+      "modalidad": "ROMPIMIENTO CERRADURA",
+      "casos": 93
+    },
+    {
+      "comuna": "07 - Robledo",
+      "modalidad": "ROMPIMIENTO CERRADURA",
+      "casos": 89
+    },
+    {
+      "comuna": "05 - Castilla",
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 85
+    },
+    {
+      "comuna": "90 - Santa Elena",
+      "modalidad": "COSQUILLEO",
+      "casos": 84
+    },
+    {
+      "comuna": "12 - La América",
+      "modalidad": "HALADO",
+      "casos": 83
+    },
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "modalidad": "SUPLANTACIÓN",
+      "casos": 78
+    },
+    {
+      "comuna": "15 - Guayabal",
+      "modalidad": "HALADO",
+      "casos": 78
+    },
+    {
+      "comuna": "08 - Villa Hermosa",
+      "modalidad": "ENGAÑO",
+      "casos": 76
+    },
+    {
+      "comuna": "01 - Popular",
+      "modalidad": "COSQUILLEO",
+      "casos": 75
+    },
+    {
+      "comuna": "09 - Buenos Aires",
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 75
+    },
+    {
+      "comuna": "12 - La América",
+      "modalidad": "ESCOPOLAMINA",
+      "casos": 75
+    },
+    {
+      "comuna": "05 - Castilla",
+      "modalidad": "ROMPIMIENTO CERRADURA",
+      "casos": 72
+    },
+    {
+      "comuna": "15 - Guayabal",
+      "modalidad": "ROMPIMIENTO DE VENTANA",
+      "casos": 71
+    },
+    {
+      "comuna": "15 - Guayabal",
+      "modalidad": "ESCOPOLAMINA",
+      "casos": 71
+    },
+    {
+      "comuna": "15 - Guayabal",
+      "modalidad": "ENGAÑO",
+      "casos": 69
+    },
+    {
+      "comuna": "09 - Buenos Aires",
+      "modalidad": "ENGAÑO",
+      "casos": 69
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "modalidad": "ROMPIMIENTO CERRADURA",
+      "casos": 68
+    },
+    {
+      "comuna": "09 - Buenos Aires",
+      "modalidad": "ROMPIMIENTO CERRADURA",
+      "casos": 67
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 67
+    },
+    {
+      "comuna": "80 - San Antonio de Prado",
+      "modalidad": "RAPONAZO",
+      "casos": 66
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "modalidad": "ESCOPOLAMINA",
+      "casos": 66
+    },
+    {
+      "comuna": "07 - Robledo",
+      "modalidad": "ESCOPOLAMINA",
+      "casos": 65
+    },
+    {
+      "comuna": "09 - Buenos Aires",
+      "modalidad": "ESCOPOLAMINA",
+      "casos": 61
+    },
+    {
+      "comuna": "07 - Robledo",
+      "modalidad": "HALADO",
+      "casos": 61
+    },
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "modalidad": "COMISIÓN DE DELITO",
+      "casos": 55
+    },
+    {
+      "comuna": "13 - San Javier",
+      "modalidad": "ESCOPOLAMINA",
+      "casos": 55
+    },
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "modalidad": "PAQUETE CHILENO",
+      "casos": 54
+    },
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "modalidad": "SIMULANDO NECESIDAD",
+      "casos": 53
+    },
+    {
+      "comuna": "13 - San Javier",
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 53
+    },
+    {
+      "comuna": "07 - Robledo",
+      "modalidad": "SIN DATO",
+      "casos": 53
+    },
+    {
+      "comuna": "90 - Santa Elena",
+      "modalidad": "ROMPIMIENTO DE VENTANA",
+      "casos": 52
+    },
+    {
+      "comuna": "03 - Manrique",
+      "modalidad": "ENGAÑO",
+      "casos": 51
+    },
+    {
+      "comuna": "05 - Castilla",
+      "modalidad": "ESCOPOLAMINA",
+      "casos": 48
+    },
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "modalidad": "FLETEO",
+      "casos": 47
+    },
+    {
+      "comuna": "60 - San Cristóbal",
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 45
+    },
+    {
+      "comuna": "02 - Santa Cruz",
+      "modalidad": "ENGAÑO",
+      "casos": 45
+    },
+    {
+      "comuna": "06 - Doce de Octubre",
+      "modalidad": "ENGAÑO",
+      "casos": 44
+    },
+    {
+      "comuna": "15 - Guayabal",
+      "modalidad": "SIN DATO",
+      "casos": 43
+    },
+    {
+      "comuna": "08 - Villa Hermosa",
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 43
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "modalidad": "HALADO",
+      "casos": 43
+    },
+    {
+      "comuna": "12 - La América",
+      "modalidad": "SIN DATO",
+      "casos": 43
+    },
+    {
+      "comuna": "13 - San Javier",
+      "modalidad": "ENGAÑO",
+      "casos": 42
+    },
+    {
+      "comuna": "03 - Manrique",
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 42
+    },
+    {
+      "comuna": "09 - Buenos Aires",
+      "modalidad": "ROMPIMIENTO DE VENTANA",
+      "casos": 37
+    },
+    {
+      "comuna": "05 - Castilla",
+      "modalidad": "FLETEO",
+      "casos": 37
+    },
+    {
+      "comuna": "50 - San Sebastián de Palmitas",
+      "modalidad": "ATRACO",
+      "casos": 36
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "modalidad": "SIN DATO",
+      "casos": 34
+    },
+    {
+      "comuna": "09 - Buenos Aires",
+      "modalidad": "HALADO",
+      "casos": 34
+    },
+    {
+      "comuna": "07 - Robledo",
+      "modalidad": "ROMPIMIENTO DE VENTANA",
+      "casos": 32
+    },
+    {
+      "comuna": "09 - Buenos Aires",
+      "modalidad": "SIN DATO",
+      "casos": 32
+    },
+    {
+      "comuna": "90 - Santa Elena",
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 32
+    },
+    {
+      "comuna": "16 - Belén",
+      "modalidad": "FLETEO",
+      "casos": 31
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "modalidad": "SUPLANTACIÓN",
+      "casos": 31
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "modalidad": "COMISIÓN DE DELITO",
+      "casos": 30
+    },
+    {
+      "comuna": "80 - San Antonio de Prado",
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 29
+    },
+    {
+      "comuna": "03 - Manrique",
+      "modalidad": "ROMPIMIENTO CERRADURA",
+      "casos": 29
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "modalidad": "PAQUETE CHILENO",
+      "casos": 28
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "modalidad": "SUPLANTACIÓN",
+      "casos": 28
+    },
+    {
+      "comuna": "07 - Robledo",
+      "modalidad": "FLETEO",
+      "casos": 28
+    },
+    {
+      "comuna": "05 - Castilla",
+      "modalidad": "SIN DATO",
+      "casos": 27
+    },
+    {
+      "comuna": "01 - Popular",
+      "modalidad": "ENGAÑO",
+      "casos": 25
+    },
+    {
+      "comuna": "08 - Villa Hermosa",
+      "modalidad": "ESCOPOLAMINA",
+      "casos": 24
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "modalidad": "PAQUETE CHILENO",
+      "casos": 24
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "modalidad": "ROMPIMIENTO DE VENTANA",
+      "casos": 23
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "modalidad": "SIMULANDO NECESIDAD",
+      "casos": 23
+    },
+    {
+      "comuna": "90 - Santa Elena",
+      "modalidad": "RAPONAZO",
+      "casos": 23
+    },
+    {
+      "comuna": "06 - Doce de Octubre",
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 23
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "modalidad": "FLETEO",
+      "casos": 22
+    },
+    {
+      "comuna": "08 - Villa Hermosa",
+      "modalidad": "ROMPIMIENTO CERRADURA",
+      "casos": 22
+    },
+    {
+      "comuna": "13 - San Javier",
+      "modalidad": "ROMPIMIENTO CERRADURA",
+      "casos": 21
+    },
+    {
+      "comuna": "15 - Guayabal",
+      "modalidad": "FLETEO",
+      "casos": 21
+    },
+    {
+      "comuna": "60 - San Cristóbal",
+      "modalidad": "ROMPIMIENTO CERRADURA",
+      "casos": 20
+    },
+    {
+      "comuna": "07 - Robledo",
+      "modalidad": "COMISIÓN DE DELITO",
+      "casos": 20
+    },
+    {
+      "comuna": "60 - San Cristóbal",
+      "modalidad": "ENGAÑO",
+      "casos": 19
+    },
+    {
+      "comuna": "70 - Altavista",
+      "modalidad": "COSQUILLEO",
+      "casos": 19
+    },
+    {
+      "comuna": "12 - La América",
+      "modalidad": "FLETEO",
+      "casos": 19
+    },
+    {
+      "comuna": "03 - Manrique",
+      "modalidad": "ESCOPOLAMINA",
+      "casos": 19
+    },
+    {
+      "comuna": "05 - Castilla",
+      "modalidad": "ROMPIMIENTO DE VENTANA",
+      "casos": 19
+    },
+    {
+      "comuna": "05 - Castilla",
+      "modalidad": "HALADO",
+      "casos": 19
+    },
+    {
+      "comuna": "80 - San Antonio de Prado",
+      "modalidad": "ENGAÑO",
+      "casos": 19
+    },
+    {
+      "comuna": "08 - Villa Hermosa",
+      "modalidad": "ROMPIMIENTO DE VENTANA",
+      "casos": 18
+    },
+    {
+      "comuna": "16 - Belén",
+      "modalidad": "SIMULANDO NECESIDAD",
+      "casos": 17
+    },
+    {
+      "comuna": "13 - San Javier",
+      "modalidad": "SIN DATO",
+      "casos": 17
+    },
+    {
+      "comuna": "70 - Altavista",
+      "modalidad": "HALADO",
+      "casos": 17
+    },
+    {
+      "comuna": "13 - San Javier",
+      "modalidad": "ROMPIMIENTO DE VENTANA",
+      "casos": 16
+    },
+    {
+      "comuna": "12 - La América",
+      "modalidad": "SUPLANTACIÓN",
+      "casos": 16
+    },
+    {
+      "comuna": "13 - San Javier",
+      "modalidad": "HALADO",
+      "casos": 16
+    },
+    {
+      "comuna": "02 - Santa Cruz",
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 16
+    },
+    {
+      "comuna": "06 - Doce de Octubre",
+      "modalidad": "ROMPIMIENTO CERRADURA",
+      "casos": 16
+    },
+    {
+      "comuna": "80 - San Antonio de Prado",
+      "modalidad": "ESCOPOLAMINA",
+      "casos": 16
+    },
+    {
+      "comuna": "90 - Santa Elena",
+      "modalidad": "ROMPIMIENTO CERRADURA",
+      "casos": 16
+    },
+    {
+      "comuna": "09 - Buenos Aires",
+      "modalidad": "FLETEO",
+      "casos": 16
+    },
+    {
+      "comuna": "09 - Buenos Aires",
+      "modalidad": "COMISIÓN DE DELITO",
+      "casos": 15
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "modalidad": "FLETEO",
+      "casos": 15
+    },
+    {
+      "comuna": "03 - Manrique",
+      "modalidad": "ROMPIMIENTO DE VENTANA",
+      "casos": 14
+    },
+    {
+      "comuna": "15 - Guayabal",
+      "modalidad": "COMISIÓN DE DELITO",
+      "casos": 14
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "modalidad": "COMISIÓN DE DELITO",
+      "casos": 14
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "modalidad": "FLETEO",
+      "casos": 13
+    },
+    {
+      "comuna": "03 - Manrique",
+      "modalidad": "SIN DATO",
+      "casos": 13
+    },
+    {
+      "comuna": "06 - Doce de Octubre",
+      "modalidad": "ESCOPOLAMINA",
+      "casos": 12
+    },
+    {
+      "comuna": "80 - San Antonio de Prado",
+      "modalidad": "ROMPIMIENTO CERRADURA",
+      "casos": 12
+    },
+    {
+      "comuna": "06 - Doce de Octubre",
+      "modalidad": "SIN DATO",
+      "casos": 12
+    },
+    {
+      "comuna": "15 - Guayabal",
+      "modalidad": "SUPLANTACIÓN",
+      "casos": 12
+    },
+    {
+      "comuna": "03 - Manrique",
+      "modalidad": "FLETEO",
+      "casos": 12
+    },
+    {
+      "comuna": "70 - Altavista",
+      "modalidad": "RAPONAZO",
+      "casos": 11
+    },
+    {
+      "comuna": "60 - San Cristóbal",
+      "modalidad": "SIN DATO",
+      "casos": 11
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "modalidad": "PAQUETE CHILENO",
+      "casos": 11
+    },
+    {
+      "comuna": "02 - Santa Cruz",
+      "modalidad": "ESCOPOLAMINA",
+      "casos": 11
+    },
+    {
+      "comuna": "06 - Doce de Octubre",
+      "modalidad": "HALADO",
+      "casos": 11
+    },
+    {
+      "comuna": "08 - Villa Hermosa",
+      "modalidad": "SIN DATO",
+      "casos": 10
+    },
+    {
+      "comuna": "16 - Belén",
+      "modalidad": "SUPLANTACIÓN",
+      "casos": 10
+    },
+    {
+      "comuna": "60 - San Cristóbal",
+      "modalidad": "ESCOPOLAMINA",
+      "casos": 10
+    },
+    {
+      "comuna": "01 - Popular",
+      "modalidad": "ESCOPOLAMINA",
+      "casos": 10
+    },
+    {
+      "comuna": "16 - Belén",
+      "modalidad": "LLAVE MAESTRA",
+      "casos": 9
+    },
+    {
+      "comuna": "12 - La América",
+      "modalidad": "PAQUETE CHILENO",
+      "casos": 9
+    },
+    {
+      "comuna": "06 - Doce de Octubre",
+      "modalidad": "ROMPIMIENTO DE VENTANA",
+      "casos": 9
+    },
+    {
+      "comuna": "16 - Belén",
+      "modalidad": "PAQUETE CHILENO",
+      "casos": 9
+    },
+    {
+      "comuna": "70 - Altavista",
+      "modalidad": "ROMPIMIENTO DE VENTANA",
+      "casos": 9
+    },
+    {
+      "comuna": "02 - Santa Cruz",
+      "modalidad": "ROMPIMIENTO CERRADURA",
+      "casos": 8
+    },
+    {
+      "comuna": "05 - Castilla",
+      "modalidad": "COMISIÓN DE DELITO",
+      "casos": 8
+    },
+    {
+      "comuna": "03 - Manrique",
+      "modalidad": "COMISIÓN DE DELITO",
+      "casos": 8
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "modalidad": "SIMULANDO NECESIDAD",
+      "casos": 8
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "modalidad": "COMISIÓN DE DELITO",
+      "casos": 7
+    },
+    {
+      "comuna": "70 - Altavista",
+      "modalidad": "ENGAÑO",
+      "casos": 7
+    },
+    {
+      "comuna": "01 - Popular",
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 7
+    },
+    {
+      "comuna": "06 - Doce de Octubre",
+      "modalidad": "FLETEO",
+      "casos": 7
+    },
+    {
+      "comuna": "16 - Belén",
+      "modalidad": "COMISIÓN DE DELITO",
+      "casos": 7
+    },
+    {
+      "comuna": "08 - Villa Hermosa",
+      "modalidad": "FLETEO",
+      "casos": 7
+    },
+    {
+      "comuna": "90 - Santa Elena",
+      "modalidad": "ENGAÑO",
+      "casos": 7
+    },
+    {
+      "comuna": "08 - Villa Hermosa",
+      "modalidad": "COMISIÓN DE DELITO",
+      "casos": 7
+    },
+    {
+      "comuna": "08 - Villa Hermosa",
+      "modalidad": "HALADO",
+      "casos": 7
+    },
+    {
+      "comuna": "02 - Santa Cruz",
+      "modalidad": "SIN DATO",
+      "casos": 6
+    },
+    {
+      "comuna": "06 - Doce de Octubre",
+      "modalidad": "COMISIÓN DE DELITO",
+      "casos": 6
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "modalidad": "LLAVE MAESTRA",
+      "casos": 6
+    },
+    {
+      "comuna": "80 - San Antonio de Prado",
+      "modalidad": "ROMPIMIENTO DE VENTANA",
+      "casos": 5
+    },
+    {
+      "comuna": "70 - Altavista",
+      "modalidad": "SIN DATO",
+      "casos": 5
+    },
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "modalidad": "LLAVE MAESTRA",
+      "casos": 5
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "modalidad": "LLAVE MAESTRA",
+      "casos": 5
+    },
+    {
+      "comuna": "12 - La América",
+      "modalidad": "LLAVE MAESTRA",
+      "casos": 5
+    },
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "modalidad": "RETENCIÓN DE DINERO",
+      "casos": 5
+    },
+    {
+      "comuna": "13 - San Javier",
+      "modalidad": "FLETEO",
+      "casos": 5
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "modalidad": "SIMULANDO NECESIDAD",
+      "casos": 5
+    },
+    {
+      "comuna": "12 - La América",
+      "modalidad": "COMISIÓN DE DELITO",
+      "casos": 5
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "modalidad": "LLAVE MAESTRA",
+      "casos": 5
+    },
+    {
+      "comuna": "03 - Manrique",
+      "modalidad": "LLAVE MAESTRA",
+      "casos": 5
+    },
+    {
+      "comuna": "50 - San Sebastián de Palmitas",
+      "modalidad": "DESCUIDO",
+      "casos": 5
+    },
+    {
+      "comuna": "70 - Altavista",
+      "modalidad": "ROMPIMIENTO CERRADUTA",
+      "casos": 5
+    },
+    {
+      "comuna": "90 - Santa Elena",
+      "modalidad": "SIN DATO",
+      "casos": 5
+    }
+  ],
+  "franja_y_tipo_dia": [
+    {
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "tipo_dia": "Día hábil",
+      "casos": 35615
+    },
+    {
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "tipo_dia": "Día hábil",
+      "casos": 34937
+    },
+    {
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "tipo_dia": "Día hábil",
+      "casos": 32758
+    },
+    {
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "tipo_dia": "Día hábil",
+      "casos": 22380
+    },
+    {
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "tipo_dia": "Fin de semana",
+      "casos": 13534
+    },
+    {
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "tipo_dia": "Fin de semana",
+      "casos": 10890
+    },
+    {
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "tipo_dia": "Fin de semana",
+      "casos": 10497
+    },
+    {
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "tipo_dia": "Fin de semana",
+      "casos": 9759
+    }
+  ],
+  "comuna_y_franja": [
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 14421
+    },
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 13412
+    },
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 10827
+    },
+    {
+      "comuna": "10 - La Candelaria (Centro)",
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "casos": 8910
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 7124
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 6272
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "casos": 5145
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "casos": 4857
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 4758
+    },
+    {
+      "comuna": "11 - Laureles - Estadio",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 4572
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 4557
+    },
+    {
+      "comuna": "14 - El Poblado",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 4551
+    },
+    {
+      "comuna": "16 - Belén",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 4346
+    },
+    {
+      "comuna": "16 - Belén",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 3241
+    },
+    {
+      "comuna": "16 - Belén",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 3051
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 2833
+    },
+    {
+      "comuna": "05 - Castilla",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 2772
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 2546
+    },
+    {
+      "comuna": "16 - Belén",
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "casos": 2382
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 2314
+    },
+    {
+      "comuna": "05 - Castilla",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 2300
+    },
+    {
+      "comuna": "07 - Robledo",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 2275
+    },
+    {
+      "comuna": "15 - Guayabal",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 2228
+    },
+    {
+      "comuna": "05 - Castilla",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 2212
+    },
+    {
+      "comuna": "04 - Aranjuez",
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "casos": 2211
+    },
+    {
+      "comuna": "07 - Robledo",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 2199
+    },
+    {
+      "comuna": "12 - La América",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 2177
+    },
+    {
+      "comuna": "07 - Robledo",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 1997
+    },
+    {
+      "comuna": "05 - Castilla",
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "casos": 1913
+    },
+    {
+      "comuna": "15 - Guayabal",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 1871
+    },
+    {
+      "comuna": "15 - Guayabal",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 1775
+    },
+    {
+      "comuna": "12 - La América",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 1751
+    },
+    {
+      "comuna": "09 - Buenos Aires",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 1651
+    },
+    {
+      "comuna": "09 - Buenos Aires",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 1623
+    },
+    {
+      "comuna": "07 - Robledo",
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "casos": 1611
+    },
+    {
+      "comuna": "12 - La América",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 1498
+    },
+    {
+      "comuna": "09 - Buenos Aires",
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "casos": 1455
+    },
+    {
+      "comuna": "15 - Guayabal",
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "casos": 1388
+    },
+    {
+      "comuna": "09 - Buenos Aires",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 1354
+    },
+    {
+      "comuna": "08 - Villa Hermosa",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 1344
+    },
+    {
+      "comuna": "12 - La América",
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "casos": 1324
+    },
+    {
+      "comuna": "08 - Villa Hermosa",
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "casos": 1102
+    },
+    {
+      "comuna": "08 - Villa Hermosa",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 1058
+    },
+    {
+      "comuna": "08 - Villa Hermosa",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 1043
+    },
+    {
+      "comuna": "03 - Manrique",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 885
+    },
+    {
+      "comuna": "06 - Doce de Octubre",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 790
+    },
+    {
+      "comuna": "13 - San Javier",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 782
+    },
+    {
+      "comuna": "13 - San Javier",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 761
+    },
+    {
+      "comuna": "03 - Manrique",
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "casos": 758
+    },
+    {
+      "comuna": "13 - San Javier",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 732
+    },
+    {
+      "comuna": "03 - Manrique",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 665
+    },
+    {
+      "comuna": "03 - Manrique",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 620
+    },
+    {
+      "comuna": "06 - Doce de Octubre",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 602
+    },
+    {
+      "comuna": "13 - San Javier",
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "casos": 597
+    },
+    {
+      "comuna": "06 - Doce de Octubre",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 596
+    },
+    {
+      "comuna": "06 - Doce de Octubre",
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "casos": 584
+    },
+    {
+      "comuna": "60 - San Cristóbal",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 574
+    },
+    {
+      "comuna": "01 - Popular",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 519
+    },
+    {
+      "comuna": "60 - San Cristóbal",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 493
+    },
+    {
+      "comuna": "60 - San Cristóbal",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 462
+    },
+    {
+      "comuna": "02 - Santa Cruz",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 458
+    },
+    {
+      "comuna": "60 - San Cristóbal",
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "casos": 418
+    },
+    {
+      "comuna": "01 - Popular",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 406
+    },
+    {
+      "comuna": "01 - Popular",
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "casos": 368
+    },
+    {
+      "comuna": "02 - Santa Cruz",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 367
+    },
+    {
+      "comuna": "80 - San Antonio de Prado",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 362
+    },
+    {
+      "comuna": "90 - Santa Elena",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 354
+    },
+    {
+      "comuna": "90 - Santa Elena",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 310
+    },
+    {
+      "comuna": "80 - San Antonio de Prado",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 299
+    },
+    {
+      "comuna": "01 - Popular",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 299
+    },
+    {
+      "comuna": "02 - Santa Cruz",
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "casos": 297
+    },
+    {
+      "comuna": "80 - San Antonio de Prado",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 272
+    },
+    {
+      "comuna": "90 - Santa Elena",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 267
+    },
+    {
+      "comuna": "02 - Santa Cruz",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 255
+    },
+    {
+      "comuna": "80 - San Antonio de Prado",
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "casos": 249
+    },
+    {
+      "comuna": "90 - Santa Elena",
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "casos": 237
+    },
+    {
+      "comuna": "70 - Altavista",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 128
+    },
+    {
+      "comuna": "70 - Altavista",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 113
+    },
+    {
+      "comuna": "70 - Altavista",
+      "franja_horaria": "00:00 - 05:59 (Madrugada)",
+      "casos": 104
+    },
+    {
+      "comuna": "70 - Altavista",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 91
+    },
+    {
+      "comuna": "50 - San Sebastián de Palmitas",
+      "franja_horaria": "12:00 - 17:59 (Tarde)",
+      "casos": 18
+    },
+    {
+      "comuna": "50 - San Sebastián de Palmitas",
+      "franja_horaria": "06:00 - 11:59 (Mañana)",
+      "casos": 12
+    },
+    {
+      "comuna": "50 - San Sebastián de Palmitas",
+      "franja_horaria": "18:00 - 23:59 (Noche)",
+      "casos": 11
+    }
+  ]
+}
