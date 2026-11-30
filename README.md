@@ -5,7 +5,7 @@ MVP web interactivo de analítica cívica que permite a ciudadanos, líderes com
 - **Aplicación en vivo:** [https://radar-seguridad-medellin.vercel.app](https://radar-seguridad-medellin.vercel.app)
 - **Repositorio:** [https://github.com/JaimeSN19/radar-seguridad-medellin](https://github.com/JaimeSN19/radar-seguridad-medellin)
 - **Asignatura:** Cátedra Industria TI — Universidad Nacional de Colombia, Sede Medellín
-- **Equipo:** Jaime Andres Saldarriaga Naranjo
+- **Equipo:** Leonard David Vivas Dallos, Johan Mauricio Ortega Ipuchima, Jorge Humberto Gaviria Botero, Jaime Andres Saldarriaga Naranjo, Andrés Felipe Rojas Gutiérrez 
 
 ## Hallazgos Clave del Análisis
 A partir del procesamiento de **170,370 registros válidos** (periodo 2019–2023):
