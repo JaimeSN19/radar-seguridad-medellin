@@ -5,7 +5,7 @@ MVP web interactivo de analítica cívica que permite a ciudadanos, líderes com
 - **Aplicación en vivo:** [https://radar-seguridad-medellin.vercel.app](https://radar-seguridad-medellin.vercel.app)
 - **Repositorio:** [https://github.com/JaimeSN19/radar-seguridad-medellin](https://github.com/JaimeSN19/radar-seguridad-medellin)
 - **Asignatura:** Cátedra Industria TI — Universidad Nacional de Colombia, Sede Medellín
-- **Equipo:** Leonard David Vivas Dallos, Johan Mauricio Ortega Ipuchima, Jorge Humberto Gaviria Botero, Jaime Andres Saldarriaga Naranjo, Andrés Felipe Rojas Gutiérrez 
+- **Equipo:** Leonard David Vivas Dallos, Johan Mauricio Ortega Ipuchima, Jorge Humberto Gaviria Botero, Jaime Andres Saldarriaga Naranjo, Andrés Felipe Rojas Gutiérrez
 
 ## Hallazgos Clave del Análisis
 A partir del procesamiento de **170,370 registros válidos** (periodo 2019–2023):
@@ -27,8 +27,19 @@ A partir del procesamiento de **170,370 registros válidos** (periodo 2019–202
 - **Frontend y API:** Next.js (App Router), TypeScript, Tailwind CSS y Recharts, con Route Handler en `/api/hurtos` y cabeceras `Cache-Control`.
 
 ## Ejecución Local
+**Requisitos previos:** Tener instalado [Node.js](https://nodejs.org/) (v18 o superior) y Git.
+
 ```bash
 git clone [https://github.com/JaimeSN19/radar-seguridad-medellin.git](https://github.com/JaimeSN19/radar-seguridad-medellin.git)
 cd radar-seguridad-medellin
 npm install
 npm run dev
+```
+
+Luego abre `http://localhost:3000` en tu navegador.
+
+## Uso de Inteligencia Artificial
+Para el desarrollo de este MVP se aplicó un flujo de **ingeniería guiada por contexto** con asistentes de IA:
+- **Diseño y arquitectura (Gemini):** Apoyo en la estructuración del problema, definición de hallazgos estadísticos, reglas de privacidad (Ley 1581 de 2012) y redacción de las especificaciones en `BRIEF.md` y `AGENTS.md`.
+- **Generación de código (GitHub Copilot en modo Agent):** Implementación asistida de los componentes en Next.js, TypeScript, Tailwind CSS y Recharts, así como del *Route Handler* en `/api/hurtos`.
+- **Auditoría humana:** El equipo ejecutó manualmente la limpieza en Python/Colab, verificó que cada métrica mostrada en la interfaz coincidiera con el dataset oficial sin datos inventados y validó el bloqueo de celdas menores a 5 casos.
